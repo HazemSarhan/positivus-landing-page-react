@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# claude
+.claude
+.mcp.json
+
+# Playwright
+*.playwright-mcp
